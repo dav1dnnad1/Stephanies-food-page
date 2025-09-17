@@ -1,0 +1,190 @@
+<!-- FILE: index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StephnEats — Delicious Street Food Delivered</title>
+  <meta name="description" content="SavorNaija — Authentic Nigerian street food. Order Jollof, Suya, Puff-Puff and more. Fast delivery across the city." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">SavorNaija</a>
+      <nav class="nav">
+        <a href="#menu">Menu</a>
+        <a href="#how">How it Works</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-ctas">
+        <button id="orderTop" class="btn primary">Order Now</button>
+        <a class="btn ghost" href="#menu">See Menu</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Real Nigerian Flavours. Fast. Fresh. Local.</h1>
+          <p>From spicy suya to rich jollof and sweet puff-puff — handcrafted daily and delivered hot across the city.</p>
+          <div class="hero-actions">
+            <button id="orderHero" class="btn primary large">Order on WhatsApp</button>
+            <a href="#menu" class="btn outline">Explore Menu</a>
+          </div>
+          <ul class="highlights">
+            <li>🔥 Daily fresh cooks</li>
+            <li>⏱️ Delivery in under 45 mins</li>
+            <li>💳 Cash & Card accepted</li>
+          </ul>
+        </div>
+        <div class="hero-media">
+          <div class="card hero-card">
+            <picture>
+              <source srcset="images/jollof.webp" type="image/webp">
+              <img src="images/jollof.jpg" alt="Jollof rice with plantain and salad" loading="lazy">
+            </picture>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="menu section container">
+      <h2 class="section-title">Popular Menu</h2>
+      <p class="section-sub">Made fresh every morning — choose a combo or build your own.</p>
+
+      <div class="menu-grid">
+        <!-- Menu Item -->
+        <article class="menu-item">
+          <img src="images/jollof-thumb.jpg" alt="Jollof Rice" loading="lazy">
+          <div class="menu-body">
+            <h3>Jollof Rice Combo</h3>
+            <p>Spicy jollof, fried plantain, stew, salad & choice of protein.</p>
+            <div class="menu-footer">
+              <span class="price">₦2,500</span>
+              <button class="btn small order-btn" data-item="Jollof Rice Combo">Order</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <img src="images/suya-thumb.jpg" alt="Suya skewers" loading="lazy">
+          <div class="menu-body">
+            <h3>Spicy Suya Plate</h3>
+            <p>Charred beef suya, onions, yaji, & fresh salad.</p>
+            <div class="menu-footer">
+              <span class="price">₦2,200</span>
+              <button class="btn small order-btn" data-item="Spicy Suya Plate">Order</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <img src="images/puffpuff-thumb.jpg" alt="Puff-puff" loading="lazy">
+          <div class="menu-body">
+            <h3>Puff-Puff (12 pcs)</h3>
+            <p>Light, airy and perfectly sweet — perfect with Milo.</p>
+            <div class="menu-footer">
+              <span class="price">₦800</span>
+              <button class="btn small order-btn" data-item="Puff-Puff (12 pcs)">Order</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <img src="images/shawarma-thumb.jpg" alt="Shawarma" loading="lazy">
+          <div class="menu-body">
+            <h3>Nigerian Shawarma</h3>
+            <p>Loaded with tasty veggies, special sauce & grilled protein.</p>
+            <div class="menu-footer">
+              <span class="price">₦1,800</span>
+              <button class="btn small order-btn" data-item="Nigerian Shawarma">Order</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="how" class="how section container">
+      <h2 class="section-title">How it Works</h2>
+      <div class="how-grid">
+        <div class="how-step">
+          <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg>
+          <h4>1. Pick your dish</h4>
+          <p>Tap any "Order" button and send your order via WhatsApp or checkout on the phone.</p>
+        </div>
+        <div class="how-step">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M3 12h18"/></svg>
+          <h4>2. We cook it fresh</h4>
+          <p>Your food is prepared by our daily cooks using fresh local ingredients.</p>
+        </div>
+        <div class="how-step">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M2 12h20"/></svg>
+          <h4>3. Delivery or pickup</h4>
+          <p>We deliver across the city or hold your order for quick pickup.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about section container">
+      <h2 class="section-title">About SavorNaija</h2>
+      <p>Born from family recipes and street-smarts — we bring honest, bold Nigerian flavors straight to your plate. Locally run and community-focused.</p>
+      <div class="stats">
+        <div>
+          <strong>5k+</strong>
+          <span>Orders delivered</span>
+        </div>
+        <div>
+          <strong>4.8</strong>
+          <span>Average rating</span>
+        </div>
+        <div>
+          <strong>Daily</strong>
+          <span>Fresh menu</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section container">
+      <h2 class="section-title">Contact & Location</h2>
+      <div class="contact-grid">
+        <div>
+          <p><strong>Phone:</strong> +234 801 000 0000</p>
+          <p><strong>Email:</strong> hello@savornaija.ng</p>
+          <p><strong>Address:</strong> 12 Food Lane, Victoria Island, Lagos</p>
+          <a href="https://wa.me/2348010000000" target="_blank" rel="noopener" class="btn primary">Chat on WhatsApp</a>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <label for="name">Name</label>
+          <input id="name" name="name" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> SavorNaija — Made with love & palm oil.</p>
+      <div class="socials">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
